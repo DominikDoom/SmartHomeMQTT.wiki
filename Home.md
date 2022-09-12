@@ -1,5 +1,7 @@
 # Wiki contents
 
-- [Specification book](https://github.com/DominikDoom/SmartHomeMQTT/wiki/Pflichtenheft) (in German)
+- [Specification book](Pflichtenheft) (in German)
 - Structural UML diagrams:
-- [Behavioral UML diagrams](https://github.com/DominikDoom/SmartHomeMQTT/wiki/Behavioral-UML-diagrams)
+   - [Full Class diagram](Full-Class-diagram)
+   - [Separate Class diagrams](Separate-Class-diagrams)
+- [Behavioral UML diagrams](Behavioral-UML-diagrams)
